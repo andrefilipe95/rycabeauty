@@ -1,12 +1,14 @@
 campaign:
-  name: Depilação a laser
-  dates: 30 e 31 de outubro
-  day_first: 30
-  day_second: 31
-  month: Outubro
-  weekday_first: Sexta-feira
-  weekday_second: Sábado
-  location: Torre da Marinha · Seixal
+  # Preencher os dados da próxima campanha antes de definir enabled: true.
+  enabled: false
+  name: ""
+  dates: ""
+  day_first: ""
+  day_second: ""
+  month: ""
+  weekday_first: ""
+  weekday_second: ""
+  location: ""
 
 laser:
   individual:
